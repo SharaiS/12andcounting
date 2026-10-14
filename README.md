@@ -56,4 +56,9 @@ For each category, I calculated: the percentage of roads bearing names from that
 - DIVA GIS, https://diva-gis.org/data.html
 ##### Sources
 - Road names : https://nl.wikipedia.org/wiki/Lijst_van_straten_in_Amsterdam#Namenlijst
-- Gender API: https://genderize.io/ 
+- Gender API: https://genderize.io/
+
+##### Limitations
+- Gender inference is imperfect,
+- Wikipedia coverage is incomplete,
+- ambiguous names were reviewed by hand.
