@@ -152,6 +152,12 @@ I loaded OpenStreetMap roads for the Netherlands into PostGIS and clipped them t
 
 I decided how to treat titles, convents, museums, families, couples and works. The relabelling and its checks were done with the help of an AI assistant (Claude). Nobody has independently verified the labels.
 
+**Optional: asking Claude about a name.** [llm_suggest.py](llm_suggest.py) asks Claude who a street is named after. By default it asks about the names marked `unconfirmed` in [needs_review.csv](gender_data/needs_review.csv). Its answers go to `gender_data/llm_suggestions.csv` and never change a label by themselves: I check each one and copy those I agree with into [label_corrections.csv](gender_data/label_corrections.csv). It needs a Claude Console account (`ant auth login`, or an `ANTHROPIC_API_KEY`) and costs a little per name. Nothing else in the project needs it.
+
+```bash
+python llm_suggest.py --dry-run
+```
+
 ### 3. Measuring
 
 Lengths are calculated in the Dutch coordinate system (EPSG:28992). "Streets only" includes residential, living, pedestrian, unclassified (minor public), tertiary, secondary and primary roads. It leaves out motorways, trunk roads, service roads, tracks, cycleways, footpaths, busways and roads under construction. The full list and reasons are in [data_analysis.ipynb](data_analysis.ipynb).
