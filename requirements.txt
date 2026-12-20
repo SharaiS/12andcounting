@@ -5,3 +5,7 @@ numpy==2.5.5
 matplotlib==3.11.2
 requests==2.34.2
 jupyter==1.1.1
+
+# Only for llm_suggest.py (optional)
+anthropic==2.23.0
+pydantic==2.14.4
