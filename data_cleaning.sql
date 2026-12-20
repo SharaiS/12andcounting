@@ -26,7 +26,7 @@ DROP COLUMN width;
 
 
 
-Select * from ams_staging; (65895)
+Select * from ams_staging; -- (65895)
 
 -- -- 2.a Consistent naming and data types
 SELECT column_name, data_type
@@ -43,6 +43,8 @@ SELECT * FROM ams_staging
 ;
 
 -- 2. b -- Changes the names to title case
+-- Note: depending on the database locale, INITCAP treats accented letters and apostrophes as word breaks (DaniëL, King'S).
+-- road_name is the join key for all label files, so it is left as is; classify.display_name() gives the readable spelling.
 UPDATE ams_staging
 SET road_name = INITCAP(road_name);
 UPDATE ams_staging
@@ -95,7 +97,7 @@ WHERE road_name IS NULL;
 -- Removes the unknown names 
 
 DELETE FROM ams_staging WHERE road_name = 'Unknown';
-Remove the proposed roads because they are unexistant at the moment
+-- Remove the proposed roads because they are unexistant at the moment
 DELETE FROM ams_staging WHERE road_type = 'Proposed';
 
 -- 3. a Removes duplicates and merges the roads using OSM_id
@@ -103,14 +105,15 @@ DELETE FROM ams_staging WHERE road_type = 'Proposed';
 CREATE TABLE ams_merged AS
 SELECT 
     MIN(osm_id) AS osm_id,  -- Assigns the smallest OSM ID to represent the road
-    road_name, road_type,
+    road_name,
+    MODE() WITHIN GROUP (ORDER BY road_type) AS road_type, -- Most common road_type among the merged segments
     ST_Union(geom) AS merged_geom-- Merges all geometries for the same road_name
 FROM ams_staging
 GROUP BY road_name;
 
 -- Verify the duplicates have been removed
 SELECT road_name, COUNT(*) AS count
-FROM ams_staging
+FROM ams_merged
 GROUP BY road_name
 HAVING COUNT(*) > 1;
 
