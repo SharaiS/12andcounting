@@ -1,0 +1,3 @@
+# Leave notebooks out of GitHub's language bar, so it shows the Python and SQL code.
+# Notebooks still display normally on GitHub.
+*.ipynb linguist-vendored
