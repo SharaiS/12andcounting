@@ -1,17 +1,18 @@
---  Run in terminal
-shp2pgsql -I -s 4326 -W "UTF-8" '*/NLD_roads.shp' public.NLD_roads | psql -h localhost -d <databasename> -U <username>
--- NLD-cities
-shp2pgsql -I -s 4326 -W "UTF-8" '*/NLD_adm/NLD_adm2.shp' public.NLD_cities | psql -h localhost -d <databasename> -U <username>
+-- 1. Enable postgis (must exist before the shapefiles are loaded)
+CREATE EXTENSION IF NOT EXISTS postgis;
 
--- In PgAdmin Run the following
+-- 2. Run in terminal (these are shell commands, not SQL; replace <path>)
+-- shp2pgsql -I -s 4326 -W "UTF-8" '<path>/NLD_roads.shp' public.NLD_roads | psql -h localhost -d <databasename> -U <username>
+-- NLD-cities
+-- shp2pgsql -I -s 4326 -W "UTF-8" '<path>/NLD_adm2.shp' public.NLD_cities | psql -h localhost -d <databasename> -U <username>
+
+-- 3. In PgAdmin Run the following
 
 CREATE TABLE public.amsterdam AS
-SELECT * FROM Public.nld_cities1
+SELECT * FROM public.nld_cities
 WHERE name_2 ='Amsterdam';
 
 
--- Check if postgis is installed
-CREATE EXTENSION IF NOT EXISTS postgis;
 -- Create the bounding box(clipping area) for Amsterdam
 
 

@@ -1,0 +1,1597 @@
+,road_name,gender
+0,Akoleien straat,other
+1,Ankerplaats,other
+2,Avenhorn straat,other
+3,Avercamp straat,other
+4,Avogadro straat,other
+5,Boorder straat,other
+6,Starrenbosch,Plant
+7,Bakkerswaal,other
+8,'S-Gravendijk dreef,Object
+9,'S-Gravenhekje,other
+10,Beeckenstein,other
+11,Beemdgras straat,Plant
+12,Beetskoog straat,other
+13,Begijnen steeg,other
+14,Bellamydwars straat,other
+15,Binair straat,other
+16,Blindeman steeg,Plant
+17,'S-Gravesande straat,other
+18,Boterbloem straat,Plant
+19,'T Nopeind,other
+20,'T Voorwerf,other
+21,10,other
+22,1e Helmers straat,other
+23,2e Helmers straat,other
+24,3e Helmers straat,other
+25,A,other
+26,A.J. Koejemans straat,other
+27,A.J. Kropholler straat,other
+28,Aalberse straat,other
+29,Aambeeld straat,other
+30,Aandewind,other
+31,Abbenes straat,other
+32,Abberdaan,other
+33,Borggraaf,other
+34,Borgloon straat,other
+35,Christoffelkruid straat,other
+36,Abrikozen straat,other
+37,Accason,other
+38,Coornhert straat,other
+39,Coppelstock straat,other
+40,Cosmarium straat,other
+41,Couhornerhoek,other
+42,Courbet straat,other
+43,Crabschuyt straat,other
+44,Dadel straat,other
+45,Daelenbroek,other
+46,Achter Oosteinde,other
+47,Achterdek,other
+48,Achtergouwtje,other
+49,Achter gracht,Object
+50,Achtersteven,other
+51,Adamello,Object
+52,Daguerre straat,other
+53,Dalstein dreef,other
+54,Diepen,other
+55,Digitaal straat,other
+56,Borneosteiger,other
+57,Doklaantje,Object
+58,Bornhout,other
+59,Borssenburg straat,other
+60,Dwars Spinhuis steeg,Object
+61,Ethosa,other
+62,Baanbrug steeg,Object
+63,Dirkshorn plantsoen,Plant
+64,Frissenstein,other
+65,Distelachter straat,other
+66,Distelkruis straat,other
+67,Gageldonk,other
+68,Distelvoor straat,other
+69,Grevelingen straat,other
+70,Ekingen straat,other
+71,Eksteenfontein,other
+72,Ekster straat,other
+73,Damrak,other
+74,Damrak steeg,other
+75,Hagenau,other
+76,Burgersdijk straat,Object
+77,Burmandwars straat,other
+78,Buskenblaser straat,other
+79,Busstation Elands gracht,Object
+80,Bussum straat,other
+81,Buziau straat,other
+82,C. Kruyswijk straat,other
+83,Honingen,other
+84,Bosplaat,other
+85,Bosrank straat,other
+86,Boterdiep straat,other
+87,Boterkers straat,other
+88,Bottelarijpassage,other
+89,Bottelarij straat,other
+90,Botter straat,other
+91,Houtkopersburgwal,other
+92,Boutens straat,other
+93,Bouvigne,other
+94,Bovenkarspel straat,other
+95,Ijzerwerker straat,other
+96,Bovenkruier,other
+97,Baeto straat,other
+98,Baionen,other
+99,Jeroenen steeg,other
+100,Bakhuys Roozeboom straat,Plant
+101,Bakkum straat,other
+102,Baldermoer,other
+103,Kemirie straat,other
+104,Balgzand straat,other
+105,Bananen straat,other
+106,Bandijk straat,Object
+107,Bankwerkerij,other
+108,Fannius Scholten straat,other
+109,Klieverink,other
+110,Bovenover,other
+111,Brachthuijzer straat,other
+112,Braeburn straat,other
+113,Bramzeil,other
+114,Kromelleboog steeg,other
+115,Banterij,other
+116,Brandewijn steeg,other
+117,Brandslang straat,other
+118,Barentsz straat,other
+119,Leiduin straat,other
+120,Barnde steeg,other
+121,Barnevelder straat,Object
+122,Brederode straat,other
+123,Bredius straat,other
+124,Bartholt Enthes straat,other
+125,Breehorn straat,other
+126,Brentano straat,other
+127,Broenshofje,other
+128,Bronckhorst straat,other
+129,K+R,other
+130,Bruinvis straat,other
+131,Monnikendwars straat,other
+132,Callantsoog straat,other
+133,Campanula straat,other
+134,Fokkezeil,other
+135,Bastenaken straat,other
+136,Basting straat,other
+137,Batjan straat,other
+138,Batterypark straat,Place
+139,Carillon straat,other
+140,Carnap straat,other
+141,Fonteinkruid straat,other
+142,Kampina,other
+143,Chassé Straat,other
+144,Noordkaap straat,other
+145,Kennemerduin straat,other
+146,Beemster straat,other
+147,FröBel straat,other
+148,Keratella straat,other
+149,Karimata straat,other
+150,Buiksloterbreek,other
+151,Oterleek straat,other
+152,Hoekenrode,other
+153,Paulusbroedersluis,Object
+154,De Borcht,other
+155,De Breek straat,other
+156,Gooijer steeg,other
+157,Karnemelk steeg,other
+158,Buitendraaierij,other
+159,Gooilust straat,other
+160,Gooimeer straat,other
+161,Gouwenaars steeg,other
+162,Gouwzee straat,Place
+163,Beijerland straat,other
+164,Ptolemaeus straat,other
+165,Belmermeer,other
+166,Beloega straat,other
+167,Benedenlangs,other
+168,Karpata straat,other
+169,Benkoelen straat,other
+170,Bennebroek straat,other
+171,Bentinck straat,other
+172,Berberis straat,other
+173,Berceuse straat,other
+174,Berchvliet,other
+175,Karper straat,other
+176,Bergmolen,Object
+177,Beringen straat,other
+178,Berlaar straat,other
+179,Bernisse straat,other
+180,Graafschap straat,other
+181,Dessel straat,other
+182,Buitenzagerij,other
+183,Bulgerstein,other
+184,Bullebak,other
+185,Deutzenhofje,other
+186,Develstein,other
+187,Bertelman straat,other
+188,Berzelius straat,other
+189,Bessemer straat,other
+190,BestevâEr straat,other
+191,Betelgeuze straat,other
+192,BethaniëNdwars straat,other
+193,BethaniëN straat,other
+194,Betuwe straat,other
+195,Beuling straat,other
+196,Beurspassage,other
+197,Beurspoortje,Object
+198,Beurs straat,other
+199,Beverwijk straat,other
+200,Diatoma straat,other
+201,Dichtershofje,other
+202,Realen gracht,Object
+203,Tjalk straat,other
+204,Bickerswerf,other
+205,Bierdragersgang,other
+206,Biesbosch straat,Plant
+207,Bijdorp plantsoen,Plant
+208,Bijdorp straat,Place
+209,Concordiahofje-Noord,other
+210,Trouringh straat,other
+211,Genhoes,other
+212,Bijlmerringsloot,Object
+213,Bijlmerweide,other
+214,Constantiahofje,other
+215,Diepenbeek plantsoen,Plant
+216,Groenburgwal,other
+217,Bilderdijk straat,Object
+218,Billiton straat,other
+219,Binnendraaierij,other
+220,Binnengasthuis straat,Object
+221,Binnenhof straat,other
+222,Dijksloot,Object
+223,Binnenkant,other
+224,Groenehuyzen,other
+225,Groenendaal straat,other
+226,Dijkwater,other
+227,Binnenvaart,other
+228,Binnenzagerij,other
+229,Blaauwlaken steeg,other
+230,Blaeu straat,other
+231,Blancefloor straat,other
+232,Blankenberge straat,other
+233,Blanken straat,other
+234,Dijsselhof plantsoen,Plant
+235,Dikninge,other
+236,Blauwburgwal,other
+237,Blauwdas straat,other
+238,Blauwhoedenveem,other
+239,Blauwpijp straat,other
+240,Blauwvoet straat,other
+241,Bleijenbeek,other
+242,Bloed straat,other
+243,Dinarpromenade,other
+244,Lakenhal straat,other
+245,Molenbeek straat,other
+246,Gentiaan straat,other
+247,Cortenbach,other
+248,Corversbos straat,Plant
+249,Cronjé Straat,other
+250,Soerapati straat,other
+251,Blokker straat,other
+252,Blokmaker straat,other
+253,Admiralen gracht,Object
+254,Admiraliteit straat,other
+255,Adrichem straat,other
+256,Akerpolder straat,Place
+257,Akersluis,Object
+258,Akerwatering straat,other
+259,Akkerdistel straat,other
+260,Blussé Straat,other
+261,Aldendriel,other
+262,Aldengoor,other
+263,Algol straat,other
+264,Amandel straat,other
+265,Amazonen straat,other
+266,Ambacht straat,other
+267,Ambulanceingang Vumc,other
+268,Ambulanceinrit Bovenij,other
+269,Ameland straat,other
+270,Amerbos,Plant
+271,Amstelbest straat,other
+272,Bocholt straat,other
+273,Boeren steeg,other
+274,Boeroe straat,other
+275,Boeton straat,other
+276,Bogortuin,other
+277,Amstelstation,other
+278,Bokkinghangen,other
+279,Bolestein,other
+280,Bolstoen,other
+281,Amstelvliet straat,other
+282,Analoog straat,other
+283,Anderiesen straat,other
+284,Andijk straat,Object
+285,Andoorn straat,other
+286,Cruquius straat,other
+287,Anjeliers straat,other
+288,Antarus straat,other
+289,Antillen straat,other
+290,Bombraak,other
+291,Haarlemmermeerstation,other
+292,Bomenrijk,other
+293,Arenborg,other
+294,Argonauten straat,other
+295,Arondeus straat,other
+296,ArèNpalm straat,Plant
+297,Asingaborg,other
+298,Assendelft straat,other
+299,Aurikel straat,other
+300,Bonnefanten straat,other
+301,Bontekoe straat,other
+302,Boomklok straat,Object
+303,Brisselkerk straat,Object
+304,Bristou,other
+305,Daalwijk,other
+306,Catharinahofje,other
+307,Geraardsbergen straat,Place
+308,Cellebroers steeg,other
+309,Daalwijk dreef,other
+310,Chrysanten straat,other
+311,Citroenen straat,other
+312,Coentunnelcircuit,other
+313,Comenius straat,other
+314,Commelin straat,other
+315,Concertgebouw,other
+316,Corantijn straat,other
+317,Corelli straat,other
+318,Dachstein,other
+319,Dadelpalm straat,Plant
+320,Cruuskerk straat,Object
+321,Crynssen straat,other
+322,CuraçAo straat,other
+323,Cuwbland straat,other
+324,Cuyperspassage,other
+325,Cuyperstrap,other
+326,D.L. Hudig straat,other
+327,Danzigerbocht,other
+328,Daveren,other
+329,De Bleeckster,other
+330,De Cuser straat,other
+331,De Duiker straat,other
+332,De Egmonden straat,other
+333,De Genestet straat,other
+334,De Kempenaer straat,other
+335,De Kluft straat,other
+336,De Lairesse straat,other
+337,De Leggende Os straat,other
+338,De Peerel straat,other
+339,De Rijp gracht,Object
+340,De Rijp straat,other
+341,Dintel straat,other
+342,De Schaapherder straat,other
+343,De Schorren straat,other
+344,De Wieden,other
+345,Dekschuit straat,other
+346,Demerara straat,other
+347,Dennenrode,other
+348,Diemermere,other
+349,Diopter,other
+350,Diepenbrock straat,other
+351,Dierenriem,other
+352,Dijkbraak,other
+353,Dijkdwars straat,other
+354,Dijkmanshuizen straat,other
+355,Dijks gracht,Object
+356,Ditlaar,other
+357,Djakartaterras,other
+358,Djambi straat,other
+359,Doblijn,other
+360,Doddendaal,other
+361,Dolhaantje straat,other
+362,Dolinga dreef,other
+363,Dollebegijnen steeg,other
+364,Donge straat,other
+365,Dorps straat Holysloot,Object
+366,Dortmuiden,other
+367,Dotterbloem straat,Plant
+368,Dovenetel straat,other
+369,Dr. E. Boekman straat,other
+370,Dr. J.A. Ringers straat,other
+371,Drakenstein,other
+372,Drieban straat,other
+373,Driedistel straat,other
+374,Driehoek straat,other
+375,Driekoningen straat,other
+376,Droogbak,other
+377,Druiven straat,other
+378,Dubbelegang,other
+379,Dubbeleworst steeg,other
+380,Dubbelink,other
+381,Dubbelink dreef,other
+382,Duifjes steeg,other
+383,Duinbeek,other
+384,Duinlust straat,other
+385,Duiveland straat,other
+386,Griend straat,other
+387,Duiven steeg,other
+388,Duizendschoon straat,other
+389,Dulong straat,other
+390,Dusart straat,other
+391,Dwarswatering,other
+392,Dwergpalm straat,Plant
+393,Dwergvinvis straat,other
+394,Edammer straat,Object
+395,Edenville,other
+396,Edumbe,other
+397,Eemland straat,other
+398,Eenden straat,other
+399,Eendracht straat,other
+400,Eenhoornsluis,Object
+401,Eensgevonden,other
+402,Egelantiers gracht,Object
+403,Egelantiers straat,other
+404,Egelskop straat,other
+405,Egoli,other
+406,Eg straat,other
+407,Eierland straat,other
+408,Einthoven straat,other
+409,Eisden straat,other
+410,Eisinga straat,other
+411,Ekangala,other
+412,Ekapa,other
+413,Elands gracht,Object
+414,Elands straat,other
+415,Elckerlijc straat,other
+416,Elementen straat,other
+417,Elfendans straat,other
+418,Elleboog steeg,other
+419,Elpermeer,other
+420,Elsrijk dreef,other
+421,Elstar straat,other
+422,Emmikhoven straat,other
+423,Empangeni,other
+424,Endumeni,other
+425,Engcobo,other
+426,Engelse steeg,other
+427,Enkeldoorn,other
+428,Enkhuizer straat,other
+429,Ennemaborg,other
+430,Entabeni,other
+431,Entrepotdok,other
+432,Elzenlaantje,Object
+433,Emanzana,other
+434,Emfuleni,other
+435,Entrepotdoksluis,Object
+436,Enzerinck,other
+437,Ereprijs,other
+438,Ereprijs straat,other
+439,Eudorina straat,other
+440,Foeliedwars straat,other
+441,Eversdal,other
+442,Evertsweert plantsoen,Plant
+443,Evertsweert straat,other
+444,Ferguut straat,other
+445,Fibiger straat,other
+446,Fleerde,other
+447,Foelie straat,other
+448,Fokkemast,other
+449,Flierbos dreef,Plant
+450,Fluitschip straat,other
+451,Foppinga dreef,other
+452,Forint plantsoen,Plant
+453,Fortuin straat,other
+454,Fossema,other
+455,Fraijlemaborg,other
+456,Frambozen straat,other
+457,Frankemaheerd,other
+458,Fraunhofer straat,other
+459,Grill'S Hofje,other
+460,G.J.M. Sarlemijn straat,other
+461,Gaasp,other
+462,Gaasp straat,other
+463,Gaasterland straat,other
+464,Gaffel straat,other
+465,Galgen straat,other
+466,Grimbergen straat,Place
+467,Galileï Plantsoen,other
+468,Galjoen straat,other
+469,Ganzebloem straat,Plant
+470,Ganzenveld straat,Object
+471,Garstkamp,other
+472,Gasthuismolen steeg,Object
+473,Gedempt Hamerkanaal,other
+474,Gedempte Begijnensloot,Object
+475,Gedempte Insteekhaven,Object
+476,Geduld,other
+477,Geelbek straat,other
+478,Geelvincks steeg,other
+479,Geleyn Bouwensz straat,other
+480,Gelre straat,other
+481,Goldberger steeg,other
+482,Grimburgwal,other
+483,Geervliet,other
+484,Geldershoofd,other
+485,Geschutswerf,other
+486,Geuzen straat,other
+487,Gieterij,other
+488,Gieters straat,other
+489,Goeree straat,other
+490,Gooioord,other
+491,Graan straat,other
+492,Grachtenvlinder,Plant
+493,Graftdijker straat,Object
+494,Granaat straat,other
+495,Grasrijk,other
+496,Graswal,other
+497,Gravestein,other
+498,Gors straat,other
+499,Goudestein,other
+500,Goudreinet straat,other
+501,Goudslagersgang,other
+502,Griane straat,other
+503,Groeneveen,other
+504,Groenhoedenveem,other
+505,Groenhoven,other
+506,Groenland straat,other
+507,Groenlust,other
+508,Groesbeek dreef,other
+509,Groet straat,other
+510,Groeze straat,other
+511,Grondzeiler,other
+512,Groningen straat,other
+513,Grootslag straat,other
+514,Grootzeil,other
+515,Grossglockner,other
+516,Grubbehoeve,other
+517,Guldehand steeg,other
+518,Guldenpromenade,other
+519,Gunterstein,other
+520,Gutser straat,other
+521,Hegeraat straat,other
+522,H.J.M. Walenkamp straat,other
+523,H.M. Kraaijvanger straat,other
+524,H.T. Zwiers plantsoen,Plant
+525,Haardstee,other
+526,Haarlemmer Houttuinen,other
+527,Haarlemmermeer straat,other
+528,Haarlemmersluis,Object
+529,Haarlemmer straat,other
+530,Hacquart straat,other
+531,Hadramout,other
+532,Hageland,other
+533,Hakfort,other
+534,Halmaheira straat,other
+535,Halvemaan steeg,other
+536,Hammarby straat,other
+537,Hamont straat,other
+538,Handboog straat,other
+539,Handmolen,Object
+540,Haparandadam,Object
+541,Haparandasteiger,other
+542,Hardeveld straat,Object
+543,Haringpakkers steeg,other
+544,Haringvliet straat,other
+545,Haroekoe straat,other
+546,Hartelstein,other
+547,Hartshoorngang,other
+548,Hasebroek straat,other
+549,Haspels straat,other
+550,Hasselaers steeg,other
+551,Heidoti straat,other
+552,Heiligewegssluis,Object
+553,Havikshorst,other
+554,Hazelaar straat,other
+555,Hechtel straat,other
+556,Heemstede straat,other
+557,Heermoes straat,other
+558,Heining,other
+559,Heliotroop straat,other
+560,Helling straat,other
+561,Helmers plantsoen,Plant
+562,Helmgras straat,Plant
+563,Hembrug straat,Object
+564,Hemelsleutel,other
+565,Hemsterhuis straat,Object
+566,Hemtunnel,other
+567,Henegouwen straat,other
+568,Hensbroeker straat,other
+569,Herenmarkt,other
+570,Herfst straat,other
+571,Hermieten straat,other
+572,Hertingen straat,other
+573,Hertzog straat,other
+574,Herwijk,other
+575,Heusden straat,other
+576,Heverlee straat,other
+577,Hijskraan straat,other
+578,Hildsven,other
+579,Hillegom straat,other
+580,Hillenraadt,other
+581,Hilmanhofje,other
+582,Hilverbeek straat,other
+583,Hilversum straat,other
+584,Hinderstein,other
+585,Hirschpassage,other
+586,Hissink straat,other
+587,Hobbema straat,other
+588,Hoekenes,other
+589,Hoekenes plantsoen,Plant
+590,Hoeksloot straat,Object
+591,Hoendiep straat,other
+592,Hofgeest,other
+593,Hofmeester straat,other
+594,Hofwijck straat,other
+595,Hogenes plantsoen,Plant
+596,Hogevecht,other
+597,Hondecoeter straat,other
+598,Holendrecht dreef,other
+599,Holendrecht straat,other
+600,Hollandia gracht,Object
+601,Holtmeulen,other
+602,Hondius straat,other
+603,Honselersdijk straat,Object
+604,Honthorst straat,other
+605,Hoogwoud straat,other
+606,Hoopende Swaen,other
+607,Hoorneboeg,other
+608,Hoogkamersgang,other
+609,Hoogoord,other
+610,Hoogoord dreef,other
+611,Hoornse straat,other
+612,Hoptille,other
+613,Houdringe,other
+614,Houthalen straat,other
+615,Hunneschans,Object
+616,Houtkopersdwars straat,other
+617,Houtmandwars straat,other
+618,Houtrijk straat,other
+619,Hudde straat,other
+620,Ingogo straat,other
+621,Huidekoper straat,other
+622,Huiden straat,other
+623,Huigenbos,Plant
+624,Huntum,other
+625,Huntum dreef,other
+626,Hunze straat,other
+627,HygiëA straat,other
+628,HäNdel straat,other
+629,Inlaag straat,other
+630,Ijdok,other
+631,Ijpromenade,other
+632,Ijselmonde straat,other
+633,Ijsel straat,other
+634,Ijsselmeer straat,other
+635,Ilpendammer straat,Object
+636,Ilperveld straat,Object
+637,Imbos,Plant
+638,Imogirituin,other
+639,Imstenrade,other
+640,In De Houtzaagmolen,Object
+641,Inzet,other
+642,J. Dunnebier straat,other
+643,J.F. Ankersmit straat,other
+644,J.F. Berghoef plantsoen,Plant
+645,J.G. Suurhoff straat,other
+646,J.J. Viotta straat,other
+647,J.P. Kloos straat,other
+648,Jaargetijden,other
+649,Jarmuiden,other
+650,Jeremisegang,other
+651,Jisperveld straat,Object
+652,Jodenbree straat,other
+653,Rosmolen,Object
+654,Jolicoeur straat,other
+655,Kaasjeskruid straat,other
+656,Kaassluis,Object
+657,Kabelgast straat,other
+658,Kalkmarkt,other
+659,Kalmoes straat,other
+660,Kalverengang,other
+661,Kalverpassage,other
+662,Kamelengang,other
+663,Kanaal straat,other
+664,Kaneelappel straat,other
+665,Kanteel,other
+666,Kantershof straat,other
+667,Kapteyn straat,other
+668,Karspel dreef,other
+669,Karthuizersdwars straat,other
+670,Karthuizers plantsoen,Plant
+671,Karthuizers straat,other
+672,Karveel straat,other
+673,Kastelen straat,other
+674,Kastrup straat,other
+675,Katrijp straat,other
+676,Kattenburger gracht,Object
+677,Kattenburgerkruis straat,other
+678,Kattenburger straat,other
+679,Kattengat,other
+680,Katwijk straat,other
+681,Kazerne straat,other
+682,Keerpunt,other
+683,Keerwal,other
+684,Keerweer,other
+685,Keizerrijk,other
+686,Kelbergen,Place
+687,Kempering,other
+688,Kerstomaat plantsoen,Plant
+689,Kervel plantsoen,Plant
+690,Ketelmakerij,other
+691,Ketelmaker straat,other
+692,Kiefskamp,other
+693,Kierkegaard straat,other
+694,Kievit straat,other
+695,Kijkduin straat,other
+696,Kikkenstein,other
+697,Kikkenstein straat,other
+698,Kikkerbloem,Plant
+699,Kinderdijk straat,Object
+700,Kinderverblijf,other
+701,Kinker straat,other
+702,Kinrooi straat,other
+703,Oudebrug steeg,Object
+704,Klaroen straat,other
+705,Klaverblad straat,other
+706,Kleefkruid straat,other
+707,Kleersloot,Object
+708,Klimopstraatje,other
+709,Klipper straat,other
+710,Kloekhorst straat,other
+711,Klokkengang,other
+712,Kloveniersburgwal,other
+713,Kloveniers steeg,other
+714,Kneppelhout straat,other
+715,Knollendam straat,Object
+716,Kolfschoten straat,other
+717,Kolksluis,Object
+718,Kolk steeg,other
+719,Koekoeks straat,other
+720,Kofschip straat,other
+721,Kogeldistel straat,other
+722,Kogge straat,other
+723,Oudekennis steeg,other
+724,Komijn straat,other
+725,Konijnen straat,other
+726,Koningsgang,other
+727,Koolrabi straat,other
+728,Koopvaarders plantsoen,Plant
+729,Koornhorst,other
+730,Koperslagerij,other
+731,Kopjacht straat,other
+732,Korenbloem straat,Plant
+733,Korsjespoort steeg,Object
+734,Kortenaer straat,other
+735,Kortenaken straat,other
+736,Kortvoort,other
+737,Kostverloren straat,other
+738,Kotteraar straat,other
+739,Kousenband straat,other
+740,Kouter straat,other
+741,Kouwenoord,Place
+742,Koxhorn,other
+743,Kraaiennest,other
+744,Kratontuin,other
+745,Kreeft straat,other
+746,Kreupel steeg,other
+747,Kraailook straat,other
+748,Kraaipan straat,other
+749,Kraandrijver straat,other
+750,Kraansluis,Object
+751,Kraanspoor,other
+752,Krabbendam straat,Object
+753,Kraijenhoff straat,other
+754,Kralenbeek,other
+755,Krasseur straat,other
+756,Krombek straat,other
+757,Kromme Leimuiden straat,other
+758,Kromme-Mijdrecht straat,other
+759,Krommehoek straat,other
+760,Krommenie straat,other
+761,Krommert straat,other
+762,Kromwijk dreef,other
+763,Kropaar straat,other
+764,Kruisbessen straat,other
+765,Kruithuis straat,Object
+766,Krulsla plantsoen,Plant
+767,Kruysweer straat,other
+768,Kuinder straat,other
+769,Kustvaarder straat,other
+770,Kwadijker straat,Object
+771,Kwakers straat,other
+772,Kwartel straat,other
+773,Kwartiermeester straat,other
+774,Kweekhoven,other
+775,Kwintsheul straat,other
+776,KöLpin straat,other
+777,Luchtvaart straat,other
+778,Lampenisten straat,other
+779,Lanaken straat,other
+780,Landbouw straat,other
+781,Landskroon,other
+782,Landsteiner straat,other
+783,Landzicht,other
+784,Langsom,other
+785,Langswater,other
+786,Langbroek dreef,other
+787,Langebrug steeg,Object
+788,Lassus straat,other
+789,Latherus straat,other
+790,Lauernesse straat,other
+791,Lavendel straat,other
+792,Le Tourmalet,other
+793,Lederambacht straat,other
+794,Leenhof straat,other
+795,Leeuwenhoek straat,other
+796,Leeuwenwerf,other
+797,Leeuwerik straat,other
+798,Leghorn straat,other
+799,Legmeer straat,other
+800,Leidekkers steeg,other
+801,Leidsebosje,Plant
+802,Leidsekruis straat,other
+803,Lindenhofje,other
+804,Leimuiden straat,other
+805,Lekkeresluis,Object
+806,Leliendaal straat,other
+807,Leliesluis,Object
+808,Lepelkruis straat,other
+809,Lepel straat,other
+810,Lesbos straat,Plant
+811,Lichter straat,other
+812,Liedekerke plantsoen,Plant
+813,Liefdesbruggetje,Object
+814,Liefdesverklaring,other
+815,Linnaeusdwars straat,other
+816,Liesdelsluis,Object
+817,Lijnbaans gracht,Object
+818,Lijnbaans steeg,other
+819,Lijnbaans straat,other
+820,Lijnden straat,other
+821,Lijnolie straat,other
+822,Lijzijde,other
+823,Limmen straat,other
+824,Limmerick,other
+825,Lindekers straat,other
+826,Lindenhoeve straat,other
+827,Locomotief straat,other
+828,Lippijn straat,other
+829,Loefzijde,other
+830,Loenen dreef,other
+831,Loenermark,other
+832,Loevestein,other
+833,Lohuis,Object
+834,Lokeren straat,other
+835,Lombardshofje,other
+836,Lontarpalm straat,Plant
+837,Looiers gracht,Object
+838,Loosdrecht dreef,other
+839,Loosduinen straat,other
+840,Loowaard,other
+841,Lorreinen straat,other
+842,Lumeij straat,other
+843,Louweshoek,other
+844,Pacaya straat,other
+845,Lutma straat,other
+846,Luvernes,other
+847,Luyendijkje,Object
+848,Luzac straat,other
+849,M. Hanenberg straat,other
+850,M.C. Addicks straat,other
+851,M.J.E. Lippits straat,other
+852,Maagdenpalm straat,Plant
+853,Maaseik straat,Plant
+854,Maasland straat,other
+855,Maassluis straat,Object
+856,Madelieven straat,other
+857,Magerhorst,other
+858,Magersfontein straat,other
+859,Magneet straat,other
+860,Makelaarsbruggetje,Object
+861,Mandarijnen straat,other
+862,Mandenmakers steeg,other
+863,Manenburg straat,other
+864,MariëNdaal,other
+865,Markengouwtunnel,other
+866,Marmolada,other
+867,Marskramer straat,other
+868,Martelaars gracht,Object
+869,Nedersticht,other
+870,Mastbos,Plant
+871,Mattenbies straat,other
+872,Medemblik straat,other
+873,Meerhuizen straat,other
+874,Meerkerk dreef,Object
+875,Mensinge,other
+876,Metroplaats,other
+877,Metrostation Nieuwmarkt,other
+878,Meiberg dreef,other
+879,Oetgensdwars straat,other
+880,Meimorgen straat,other
+881,Melkdistel straat,other
+882,Meloenen straat,other
+883,Memeleiland,Place
+884,Menado straat,other
+885,Mercator straat,other
+886,Mesdag straat,other
+887,Messchaert straat,other
+888,Rotgans steeg,other
+889,Metrostation Wibaut straat,other
+890,Metsel straat,other
+891,Middelhoff straat,other
+892,Middelie straat,other
+893,Middelveld straat,Object
+894,Middenmeer,other
+895,Middentunnel,other
+896,Midscheeps,other
+897,Minahassa straat,other
+898,Minckelers straat,other
+899,Minnemoers straat,other
+900,Moddermolen straat,Object
+901,Modelmaker straat,other
+902,Moederkruid straat,other
+903,Moerbeien straat,other
+904,Moerbeke,other
+905,Moerdijk straat,Object
+906,Moersbergen,Place
+907,Molenwerf,other
+908,Molenwijk,other
+909,Molukken straat,other
+910,Molukken straat (Insulinde weg),Plant
+911,Mondlane straat,other
+912,Nieuwmarkt,other
+913,Monnikendammer plantsoen,Plant
+914,Monniken straat,other
+915,Monnikskap straat,other
+916,Montelbaan straat,other
+917,Montferland straat,other
+918,Moreelse straat,other
+919,Morellen straat,other
+920,Mosterdpot steeg,other
+921,Motorwal,other
+922,Mouthaan steeg,other
+923,Muider straat,other
+924,Muntendam straat,Object
+925,Mussen straat,other
+926,Muurbloem straat,Plant
+927,N. Lansdorp straat,Place
+928,Naaldwijk straat,other
+929,Naardermeer straat,other
+930,Nadorst steeg,other
+931,Nageljongen straat,other
+932,Ndsm- Straat,other
+933,Nederhoven,other
+934,Neerkanne,other
+935,Nepveu straat,other
+936,Nesserhoek,other
+937,Nesserland,other
+938,Nesserton,other
+939,Nibbixwoud straat,other
+940,Nickerie straat,other
+941,Nierkerke straat,Object
+942,Niers straat,other
+943,Nieuwenhuysen straat,other
+944,Nieuwerhoek,other
+945,Nieuwpoort straat,Object
+946,Nieuwebrug steeg,Object
+947,Nieuwegrachtje,Object
+948,Nieuwendammer straat,Object
+949,Nieuwevaart,other
+950,Nieuwezijds Kolk,other
+951,Nieuwezijds Voorburgwal,other
+952,Nisser straat,other
+953,Noord,other
+954,Noord-Beveland straat,other
+955,Noorder Valdeur,other
+956,Noordwal,other
+957,Noorderbreedte,other
+958,Noorderdwars straat,other
+959,Noorderhoofd,other
+960,Noorderkerk straat,Object
+961,Noorderkroon straat,other
+962,Noordermarkt,other
+963,Noorder straat,other
+964,Noordholland straat,other
+965,Noordzijde,other
+966,Notarisappel straat,other
+967,Noten straat,other
+968,Oermilla Tewarie straat,other
+969,Oesjesduiker,other
+970,Oetewaler straat,other
+971,Ogentroost straat,Plant
+972,Okeghem straat,other
+973,Oldambt straat,Object
+974,Oldengaarde,other
+975,Oliepalm straat,Plant
+976,Olieslagers steeg,other
+977,Olifantswerf,other
+978,Oltmans straat,other
+979,Oogst straat,other
+980,Olympisch Stadion,other
+981,Ombilin straat,other
+982,Omval,other
+983,Onbekende gracht,Object
+984,Onderlangs,other
+985,Onkelboeren steeg,other
+986,Onsenoort,other
+987,Onstein,other
+988,Oostakker straat,other
+989,Oosteinde,other
+990,Oostenburgerdwars straat,other
+991,Oostenburger gracht,Object
+992,Oostenburgermidden straat,other
+993,Oostenburgervoor straat,other
+994,Oosterdok,other
+995,Oosterdoks straat,other
+996,Oosterend straat,other
+997,Oosterlengte,other
+998,Oostermeer straat,other
+999,Oostertoegang,other
+1000,Oosthuizen straat,other
+1001,Oostoever,Place
+1002,Oosttunnel,other
+1003,Oostzaan straat,other
+1004,Opdijk straat,Object
+1005,Openhart steeg,other
+1006,Opmerkzaam,other
+1007,Ortelius straat,other
+1008,Ortler,other
+1009,Ossenspook steeg,other
+1010,Oturia,other
+1011,Ouborg,other
+1012,Oudemanhuispoort,Object
+1013,Oudenaarde plantsoen,Plant
+1014,Oudeschans,Object
+1015,Oudezijds Achterburgwal,other
+1016,Oudezijds Kolk,other
+1017,Oudezijds Voorburgwal,other
+1018,Oudorper straat,Place
+1019,Overamstel straat,other
+1020,Overdam,Object
+1021,Overflakkee straat,other
+1022,Overhaalsgang,other
+1023,Overhaal straat,other
+1024,Overleg,other
+1025,Overpelt straat,other
+1026,Oversinge,other
+1027,Overslag,other
+1028,Paerlduiker,other
+1029,Palestrina straat,other
+1030,Palmdwars straat,other
+1031,Overtoom,other
+1032,Overveen straat,other
+1033,Overvoorde,other
+1034,P. Lieftinck straat,other
+1035,Paardekraal straat,other
+1036,Paarden straat,other
+1037,Paltrok,other
+1038,Panchuli steeg,other
+1039,Pandim steeg,other
+1040,Pandorina straat,other
+1041,Pannerden straat,other
+1042,Pantograaf straat,other
+1043,Papaverhoek,other
+1044,Papenbroeks steeg,other
+1045,Papenbrug steeg,Object
+1046,Papendrecht straat,other
+1047,Papiermolensluis,Object
+1048,Paradijsappel straat,other
+1049,Paramaribo straat,other
+1050,Parlevinker,other
+1051,Pazzani straat,other
+1052,Passeerders gracht,Object
+1053,Passeerders straat,other
+1054,Pasubio,other
+1055,Patroclos straat,other
+1056,Scharrebiersluis,Object
+1057,Pekelharing straat,other
+1058,Pelerin,other
+1059,Penseel straat,other
+1060,Perzik straat,other
+1061,Petmolen,Object
+1062,Polanen straat,other
+1063,Petten straat,other
+1064,Peursum straat,other
+1065,Pieneman straat,other
+1066,Scharwouder straat,other
+1067,Pijlkruid straat,other
+1068,Pijl steeg,other
+1069,Pikolet straat,other
+1070,Pilatus,other
+1071,Piloten straat,other
+1072,Pinksterbloem straat,Plant
+1073,Plaatwerker straat,other
+1074,Plancius straat,other
+1075,Planeten straat,other
+1076,Plantage Muider gracht,Object
+1077,Pleimuiden,other
+1078,Pleso straat,other
+1079,Ploeg straat,other
+1080,Plutarchus straat,other
+1081,Poederooien straat,other
+1082,Poeldijk straat,Object
+1083,Poentunnel,other
+1084,Poggenbeek straat,other
+1085,Polsbroek straat,other
+1086,Polygoon gracht,Object
+1087,Pompman straat,other
+1088,Ponser straat,other
+1089,Pontanus straat,other
+1090,Pontsteiger,other
+1091,Poolster straat,other
+1092,Poortland,other
+1093,Populier straat,other
+1094,Portengen straat,other
+1095,Portsmuiden,other
+1096,Potgieter straat,other
+1097,Potvis straat,other
+1098,Preanger straat,other
+1099,Presanella,other
+1100,Pretorius straat,other
+1101,Prikneus,other
+1102,Profilti gracht,Object
+1103,Programmeur straat,other
+1104,Prinseneiland,Place
+1105,Psychiatrisch,other
+1106,Prinsenhofs steeg,other
+1107,Prinsenliefhebbersgang,other
+1108,Prinsensluis,Object
+1109,Purperhoedenveem,other
+1110,PyreneeëN,other
+1111,Quellijn straat,other
+1112,R. Castelijn straat,other
+1113,R.J.H. Fortuyn straat,other
+1114,Raadhuis straat,Object
+1115,Raamdwars straat,other
+1116,Raampoort,Object
+1117,Raderboot straat,other
+1118,Rapenburger straat,other
+1119,Rapengang,other
+1120,Ravenstein straat,other
+1121,Ravenwerf,other
+1122,Ramskooi,other
+1123,Rangeerder straat,other
+1124,Reesluis,Object
+1125,Reguliersbree straat,other
+1126,Reguliersdwars straat,other
+1127,Reguliers gracht,Object
+1128,Reigersbos,Plant
+1129,Reigersbosachterom,Plant
+1130,Reigersbos dreef,Plant
+1131,Reimerswaal straat,other
+1132,Reinveen,other
+1133,Reitdiep straat,other
+1134,Reling,other
+1135,Remijden,other
+1136,Rengerskerke straat,Object
+1137,Renswoude straat,other
+1138,Revaleiland,Place
+1139,Rhijnestein,other
+1140,Schokland straat,other
+1141,Rietlandterras,other
+1142,Rietnesse,other
+1143,Rietwijker straat,other
+1144,Rijgersborgh,other
+1145,Rijnsburg straat,other
+1146,Rijsbes straat,other
+1147,Rijswijk straat,other
+1148,Rodenrijs straat,other
+1149,Rochussen straat,other
+1150,Roepie Kruize straat,other
+1151,Roeselare straat,other
+1152,Roesiel,other
+1153,Roggeveen straat,other
+1154,Rolleman straat,other
+1155,Romeinsarm steeg,other
+1156,Rondeel,other
+1157,Rookmelder straat,other
+1158,Roomolen straat,Object
+1159,Roompot straat,other
+1160,Roomtuintjes,other
+1161,Rooswijck,other
+1162,Roseboom,Plant
+1163,Rosendaal straat,other
+1164,Rozenboom steeg,Plant
+1165,Rozengang,other
+1166,Rozijnen straat,other
+1167,Schaepman straat,other
+1168,Ruigoord,other
+1169,Ruimzicht,other
+1170,Ruisriet straat,other
+1171,Rumbeke,other
+1172,Rumphius straat,other
+1173,Rustenburgerdwars straat,other
+1174,Rustenburger straat,other
+1175,Rusthof straat,other
+1176,Ruwelswal,other
+1177,Ruysch straat,other
+1178,RéAumur straat,other
+1179,RöNtgen straat,other
+1180,Saaftinge straat,other
+1181,Saenredam straat,Object
+1182,Saffier straat,other
+1183,Salland straat,other
+1184,Saltet straat,other
+1185,Samenwerking,other
+1186,Sandenburch,other
+1187,Sandhorst,other
+1188,Sandwijk,other
+1189,Schaik straat,other
+1190,Schakel straat,other
+1191,Schapen steeg,other
+1192,Sarphati straat,other
+1193,Sassenheim straat,other
+1194,Savelsbos,Plant
+1195,Saxenburgerdwars straat,other
+1196,Saxenburger straat,other
+1197,Schaaf straat,other
+1198,Schaarbeek straat,other
+1199,Schaarsbergen straat,Place
+1200,Scheepstimmerman straat,other
+1201,Schelde straat,other
+1202,Schelluinen straat,other
+1203,Schollenbrug straat,Object
+1204,Scherpenzeel straat,Place
+1205,Schieman straat,other
+1206,Schiermonnikoog straat,other
+1207,Schierstins,other
+1208,Schinkelhaven straat,Object
+1209,Schipbeek straat,other
+1210,Schipmolen,Object
+1211,Schoener straat,other
+1212,Schoenmakersgang,other
+1213,Schoffel straat,other
+1214,Schonerwoerd straat,other
+1215,Schoolmeester straat,other
+1216,Schoonboom straat,Plant
+1217,Schoonhoven dreef,other
+1218,Schoorl straat,other
+1219,Schoorsteenvegers steeg,other
+1220,Schorpioen straat,other
+1221,Schotse Hooglanden,other
+1222,Schouw straat,other
+1223,Schoven straat,other
+1224,Schuitenhuis straat,Object
+1225,Schuttersgalerij,other
+1226,Schweigmann straat,other
+1227,Scotuslaantje,Object
+1228,Sinderen straat,other
+1229,Seinwachter straat,other
+1230,Senefelder straat,other
+1231,Siboga straat,other
+1232,Sibrandus Stratingh straat,other
+1233,Sierenborch,other
+1234,Sijlhoff,other
+1235,Sijpestein,other
+1236,Sijsjes straat,other
+1237,Sikkel straat,other
+1238,Silodam,Object
+1239,Silvolde straat,other
+1240,Silvretta,other
+1241,Simonshaven straat,Object
+1242,Simonskerke straat,Object
+1243,Simplon,other
+1244,Sinaasappel straat,other
+1245,Slingerbeek straat,other
+1246,Sinjeur Semeyns straat,other
+1247,Slaak straat,other
+1248,Slagersgang,other
+1249,Slangenwortel,other
+1250,Slapers steeg,other
+1251,Slauerhoff straat,other
+1252,Sleewijk straat,other
+1253,Slego,other
+1254,Slepers steeg,other
+1255,Sleutelbloem straat,Plant
+1256,Slichtenhorst straat,other
+1257,Sliedrecht straat,other
+1258,Slijk straat,other
+1259,Slijter straat,other
+1260,Slikkerveer straat,other
+1261,Slootdorp straat,Place
+1262,Sloot straat,other
+1263,Sloterdijk steeg,Object
+1264,Sloterdijk straat,Object
+1265,Snorrenhoef straat,other
+1266,Soembawa straat,other
+1267,Slufter,other
+1268,Sluis straat,other
+1269,Sneeuwbal straat,other
+1270,Snellerwaard gracht,Object
+1271,Snelleveld straat,Object
+1272,Snellius straat,other
+1273,Snoekjes gracht,Object
+1274,Snoekjes steeg,other
+1275,Soestdijk straat,Object
+1276,Soetendaal,other
+1277,Solebay straat,other
+1278,Sommelsdijk straat,Object
+1279,Sonderbuur,other
+1280,Sontvaarder straat,other
+1281,Spaanse Brabander straat,other
+1282,Spakenburg straat,other
+1283,Spitskop straat,other
+1284,Spaarndammer plantsoen,Plant
+1285,Spaarndammer straat,Object
+1286,Spaarndammertunnel,Object
+1287,Spaarpot steeg,other
+1288,Spinnekop,other
+1289,Spanderswoud straat,other
+1290,Speelman straat,other
+1291,Speerdistel straat,other
+1292,Spelderholt,other
+1293,Speulde straat,other
+1294,Spijkerboor steeg,other
+1295,Spijtellaantje,Object
+1296,Spinaker,other
+1297,Spinhuis steeg,Object
+1298,Spoorslag,other
+1299,Sportas,other
+1300,Tegenhouder straat,other
+1301,Stade De Colombes,other
+1302,Starrenbosch straat,Plant
+1303,Statenjacht straat,other
+1304,Steenbok straat,other
+1305,Steenderen straat,other
+1306,Stapels,other
+1307,Staring straat,other
+1308,Steenhouwersgang,other
+1309,Steenhouwers steeg,other
+1310,Steiger 1,other
+1311,Steiger 2,other
+1312,Steiger 3,other
+1313,Steiger 4,other
+1314,Steiger 5,other
+1315,Steiger 6,other
+1316,Steiger 7,other
+1317,Steiger 8,other
+1318,Steiger A,other
+1319,Steiger B,other
+1320,Steiger C,other
+1321,Steiger D,other
+1322,Stellendam straat,Object
+1323,Sterappel straat,other
+1324,Sterren straat,other
+1325,Stettineiland,Place
+1326,Sticht straat,other
+1327,Stieltjes straat,other
+1328,Stolwijk straat,other
+1329,Stompetoren straat,Object
+1330,Struisgras straat,Plant
+1331,Stoomgemaal straat,other
+1332,Stormvloedkering straat,other
+1333,Stoutenburg gracht,Object
+1334,Stracké Straat,other
+1335,Streefkerk straat,Object
+1336,Stromarkt,other
+1337,Suikerbakkers steeg,other
+1338,Suikerdiefje straat,other
+1339,Swalm straat,other
+1340,Swammerdam straat,Object
+1341,Taandwars straat,other
+1342,Teerketel steeg,other
+1343,Tefelen straat,other
+1344,Teilingen,other
+1345,Tekkop straat,other
+1346,Tempelhof straat,other
+1347,Teniers straat,other
+1348,Terlet straat,other
+1349,Tjasker,other
+1350,Ternate straat,other
+1351,Tesselschade straat,other
+1352,Teteringen straat,other
+1353,Teuge straat,other
+1354,Tholen straat,other
+1355,Tichel straat,other
+1356,Tidore straat,other
+1357,Tiengemeten straat,other
+1358,Tijnmuiden,other
+1359,Tilanus straat,other
+1360,Tintoretto straat,other
+1361,Tofana,other
+1362,Tolbrug straat,Object
+1363,Toldwars straat,other
+1364,Tolkamer straat,other
+1365,Tollens straat,other
+1366,Tolsende straat,other
+1367,Tomaten straat,other
+1368,Tomini straat,other
+1369,Tongelaer,other
+1370,Tongeren straat,other
+1371,Topaas straat,other
+1372,Torenmolen,Object
+1373,Torensluis,Object
+1374,Torenven,other
+1375,Tosari straat,other
+1376,Tosarituin,other
+1377,Tourniaire straat,other
+1378,Toutenburg straat,other
+1379,Touwslager straat,other
+1380,Treeft steeg,other
+1381,Tricht straat,other
+1382,Trompenburg straat,other
+1383,Trompettersgang,other
+1384,Trompetters steeg,other
+1385,Tuiger straat,other
+1386,Tuimelaar straat,other
+1387,Tuinbouw straat,other
+1388,TurbóN,other
+1389,Tussendek,other
+1390,Tutein Nolthenius straat,other
+1391,Twello straat,other
+1392,Twikkel,other
+1393,Twiske straat,other
+1394,Uilenburger steeg,other
+1395,Uilenburgerwerf,other
+1396,Uilenstede,other
+1397,Uitdammer Dorps straat,Object
+1398,Utrechtsedwars straat,other
+1399,Utrechtse straat,other
+1400,Vaalmuiden,other
+1401,Uiterwaarden straat,other
+1402,Uitgeest straat,other
+1403,Uithoorn straat,other
+1404,Valburg dreef,other
+1405,Valckenier straat,other
+1406,Valeriusterras,other
+1407,Valkenburger straat,other
+1408,Valkenstein,other
+1409,Valkkoog straat,other
+1410,Valreep,other
+1411,Varkenssluis,Object
+1412,Vecht straat,other
+1413,Veemarkt,other
+1414,Veenbes straat,other
+1415,Veeteelt straat,other
+1416,Veldbies straat,other
+1417,Veldzicht,other
+1418,Voetboog straat,other
+1419,Venetië Straat,other
+1420,Venhuizen straat,other
+1421,Vennepluim straat,other
+1422,Verbindingsdam,Object
+1423,Verbinding straat,other
+1424,Verdraagzaam,other
+1425,Verlengd Buitenveer,other
+1426,Verleun straat,other
+1427,Vertrouwen,other
+1428,Ververs straat,other
+1429,Vervooren straat,other
+1430,Vianen straat,other
+1431,Vierhuysen,other
+1432,Viermaster straat,other
+1433,Vierwindendwars straat,other
+1434,Vierwinden straat,other
+1435,Vijverhoef,other
+1436,Vijzel gracht,Object
+1437,Vijzel straat,other
+1438,Vilvoorde straat,other
+1439,Violetten straat,other
+1440,Viveporten straat,other
+1441,Vlaggemast,other
+1442,Vleuten straat,other
+1443,Vliegtuig straat,other
+1444,Vliet straat,other
+1445,Vlimmeren straat,other
+1446,Vluchtladder straat,other
+1447,Vogelenzang straat,other
+1448,Volharding,other
+1449,Volkerak straat,other
+1450,Vondelkerk straat,Object
+1451,Vossius straat,other
+1452,Vredenburger steeg,other
+1453,Voorburg straat,other
+1454,Voordek,other
+1455,Voordewind,other
+1456,Voorgrift,other
+1457,Voormalige Gedempte Huidenvettersloot,Object
+1458,Voormalige Stadstimmertuin,other
+1459,Voorne straat,other
+1460,Voorsteven,other
+1461,Voorthuizen straat,other
+1462,Vorselaar straat,other
+1463,Vosmaer straat,other
+1464,Vossenbes straat,other
+1465,Vreedenhaven,Object
+1466,Vriesseveem,other
+1467,Vrijzicht,other
+1468,Vrolik straat,other
+1469,Vrouwenmantel straat,other
+1470,Vumc Hoofdingang,other
+1471,Vuurwerker plantsoen,Plant
+1472,W.J. Bijleveld straat,Object
+1473,W.J. Knoop straat,other
+1474,W.L. Penning straat,other
+1475,Waaigat,other
+1476,Wachterlied plantsoen,Plant
+1477,Wamel straat,other
+1478,Wagenaar straat,other
+1479,Wageningen dreef,other
+1480,Wakker straat,other
+1481,Walcheren straat,other
+1482,Walmolen,Object
+1483,Walvisvaart,other
+1484,Waregem straat,other
+1485,Warmoes straat,other
+1486,Warmond straat,other
+1487,Warnsborn,other
+1488,Waterlelie gracht,Plant
+1489,Waterloop,other
+1490,Watermolen,Object
+1491,Waterpoort steeg,Object
+1492,Waterschap straat,other
+1493,Watervoort,other
+1494,Wedderborg,other
+1495,Weegbree straat,other
+1496,Weerdestein,other
+1497,Weesper straat,other
+1498,Weesperzijde,other
+1499,Weissenbruch straat,other
+1500,Weissman straat,other
+1501,Welsumer straat,other
+1502,Wenslauer straat,other
+1503,Werf straat,other
+1504,Werkendam straat,Object
+1505,Werkhoven straat,other
+1506,Werktuig straat,other
+1507,Wervershoof straat,other
+1508,Westbroek straat,other
+1509,Westeinde,other
+1510,Westerlengte,other
+1511,Westermarkt,other
+1512,Westertoegang,other
+1513,Westerwolde straat,other
+1514,Westerduinen straat,other
+1515,Westerhoofd,other
+1516,Westerkogge straat,other
+1517,Westtunnel,other
+1518,Westwouder straat,other
+1519,Westzaan straat,other
+1520,Weteringschans,Object
+1521,Wetering straat,other
+1522,Wevelgem straat,other
+1523,Wibaut straat,other
+1524,Wiborgeiland,Place
+1525,Wichers straat,other
+1526,Wielewaal straat,other
+1527,Wielingen straat,other
+1528,Wiellader straat,other
+1529,Wierde straat,other
+1530,Wieringerwaard straat,other
+1531,Wigbolt Ripperda straat,other
+1532,Wijde Ekstergang,other
+1533,Wijdegang,other
+1534,Wijdenesser straat,other
+1535,Wijde steeg,other
+1536,Wijnkers straat,other
+1537,Wijnsilopassage,other
+1538,Wijnsilo straat,other
+1539,Wijsmuller straat,other
+1540,Wijttenbach straat,other
+1541,Wildenborch,other
+1542,Wildrijk straat,other
+1543,Willebroek straat,other
+1544,Willemskerke straat,Object
+1545,Willeskop straat,other
+1546,Woestduin straat,other
+1547,Winterdijk straat,Object
+1548,Winthont straat,other
+1549,Wisselwerking,other
+1550,Witbol straat,other
+1551,Withoedenveem,other
+1552,Wittenburger gracht,Object
+1553,Wognumer plantsoen,Plant
+1554,Wognumer straat,other
+1555,Wolfsmelk,other
+1556,Wormerveer straat,other
+1557,Woubrugge straat,Object
+1558,Woudrichem straat,other
+1559,Woutertje Pieterse straat,other
+1560,Wouwerman straat,other
+1561,Wyandotte straat,other
+1562,Zaagmolen straat,Object
+1563,Zeilmaker straat,other
+1564,Zakslootje,Object
+1565,Zanddwars straat,other
+1566,Zandhoek,other
+1567,Zandstrooier straat,other
+1568,Zandvoort straat,other
+1569,Zeeburger straat,other
+1570,Zeevaart,other
+1571,Zekering straat,other
+1572,Zelzate straat,other
+1573,Ziekentroostersgang,Plant
+1574,Zilverplevier straat,other
+1575,Zilverschoon straat,other
+1576,Zocher straat,other
+1577,Zomerdijk straat,Object
+1578,Zonhoven straat,other
+1579,Zonnebeke,other
+1580,Zonzeel straat,Place
+1581,Zorgzaam,other
+1582,Zoutkeets gracht,Object
+1583,Zuideinde,other
+1584,Zuidewijn,other
+1585,Zuidgors straat,other
+1586,Zuidoost,Place
+1587,Zuidwest,Place
+1588,Zutendaal straat,other
+1589,Zwaag straat,other
+1590,Zwaardemaker straat,other
+1591,Zwaluw straat,other
+1592,Zwanenburgwal,other
+1593,Zwartehand steeg,other
+1594,Zwartlaken steeg,other
+1595,Zwenkgras straat,Plant
